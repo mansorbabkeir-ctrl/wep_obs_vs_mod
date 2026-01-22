@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>مقارنه بين القياسات و النماذج</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>مقارنة بين بيانات الرصد وبيانات النماذج البحرية </h1>
+<h3>
+تمت المقارنة باستخدام درجة حرارة سطح البحر (SST)
+ومتوسط منسوب سطح البحر (SSH)
+</h3>
+<h4>منصور أشرف بابكير - سامر محمد الزهراني</h4>
+<h4>المركز الوطني للارصاد - قسم النمذجه العددية</h4>
+<div id="mainButtons" class="buttons">
+    <button onclick="chooseSST()">SST</button>
+    <button onclick="chooseSSH()">SSH</button>
+</div>
+
+
+<div id="introContent" class="image-box intor-images">
+    <img src="SST_overview.png" alt="SST overview">
+    <p>
+تم الحصول على بيانات النماذج العددية من منصة Copernicus،
+وتهدف هذه الدراسة إلى مقارنة بيانات النماذج
+مع القياسات الستلايت لدرجة حرارة سطح البحر.
+    </p>
+
+    <img src="SSH_overview.png" alt="SSH overview">
+    <p>
+تم استخدام بيانات القياسات من منطقة الدراسة
+بما في ذلك درجة حرارة سطح البحر ومتوسط منسوب سطح البحر،
+وتم الحصول على هذه البيانات من موقع NOAA
+و موقع المحطه في الولايات المتحدة الامريكيا في ولاية نيو جيرسي في مدينة اتلانتيك
+39.356N - 74.417W.
+    </p>
+</div>
+
+
+<div id="backButton" class="buttons" style="display:none;">
+    <button onclick="goBack()">رجوع</button>
+</div>
+
+<div id="subButtons" class="buttons" style="display:none;">
+    <button id="fullPeriodBtn" onclick="showFullPeriod()">سنة 2024</button>
+    <button id="shortPeriodBtn" onclick="showShortPeriod()">فترة قصيرة</button>
+    <button id="extraBtn" onclick="showExtra()">خريطة</button>
+</div>
+
+
+<div class="image-box">
+    <img id="dataImage" src="" alt="">
+    <p id="imageText"></p>
+</div>
+
+<script src="script.js">
+
+</script>
+</body>
+</html>

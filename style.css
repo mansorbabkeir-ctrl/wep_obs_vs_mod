@@ -1,0 +1,115 @@
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #eef2f3, #d9e2ec);
+    color: #1f2933;
+    text-align: center;
+}
+
+/* العناوين */
+h1 {
+    margin-top: 30px;
+    font-size: 34px;
+    color: #0b3c5d;
+}
+
+h3 {
+    font-weight: normal;
+    color: #334e68;
+    margin-bottom: 30px;
+}
+h4 {
+    font-weight: normal;
+    color: #334e68;
+    margin-bottom: 30px;
+    text-align: center;
+
+}
+
+/* الأزرار */
+.buttons {
+    margin: 25px 0;
+}
+
+button {
+    padding: 12px 28px;
+    margin: 8px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #1f7a8c;
+    color: white;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #FF8c00;
+    transform: translateY(-3px);
+}
+
+/* صندوق المحتوى */
+.image-box {
+    max-width: 400px;
+    margin: 35px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* ===== صور المقدمة جنب بعض ===== */
+.intro-images {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.intro-images img {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 12px;
+    margin: 10px 0;
+}
+
+.intro-images p {
+    max-width: 420px;
+    margin: 0 auto 20px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #243b53;
+}
+
+/* صور النتائج */
+.image-box img {
+    width: 100%;
+    max-width: 850px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+/* نص النتائج */
+.image-box p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #243b53;
+}
+#dataImage {
+    width: 150%;
+    max-width: 900px;
+    height: auto;
+    display: block;
+    margin: 30px auto;
+}
+
+/* زر الرجوع */
+#backButton button {
+    background: #8d99ae;
+}
+
+#backButton button:hover {
+    background: #6c757d;
+}
